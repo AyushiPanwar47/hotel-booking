@@ -1,0 +1,8 @@
+node_modules
+server/uploads/
+
+.env
+.env.*
+uploads/
+logs/
+*.log
